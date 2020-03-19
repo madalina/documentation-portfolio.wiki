@@ -1,4 +1,4 @@
-# json song object documentation
+# Simple song
 
 JSON Example:
 ```
