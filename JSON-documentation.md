@@ -1,4 +1,4 @@
-# Simple song
+## Simple song
 
 JSON Example:
 ```
