@@ -1,4 +1,4 @@
-# json documentation
+# json song object documentation
 
 JSON Example:
 ```
@@ -17,8 +17,8 @@ JSON Example:
 Documentation example:
 
 Element | Description | Type | Notes
-:------ | :---------- | :--- | :----
+------ | ---------- | --- | ----
 song | Top level | song data type 
-- title | Song title | string
-- artist | Artist name | string
-- musicians | A list of musicians playing the song | array of string
+&nbsp;&nbsp;&nbsp;title | Song title | string
+&nbsp;&nbsp;&nbsp;artist | Artist name | string
+&nbsp;&nbsp;&nbsp;musicians | A list of musicians playing the song | array of string
